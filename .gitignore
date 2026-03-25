@@ -51,4 +51,4 @@ uploads/
 *.swp
 *.swo
 .DS_Store
-Thumbs.db
+Thumbs.dbserver/src/Messenger.API/firebase-credentials.json
