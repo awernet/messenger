@@ -1,0 +1,54 @@
+# ===== Flutter / Android =====
+mobile/build/
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.pub-cache/
+mobile/.pub/
+mobile/android/.gradle/
+mobile/android/local.properties
+mobile/android/app/debug/
+mobile/android/captures/
+mobile/*.iml
+mobile/dist/
+*.apk
+*.aab
+
+# ===== .NET / C# =====
+server/**/bin/
+server/**/obj/
+server/**/*.user
+server/**/*.suo
+server/.vs/
+server/**/.vs/
+*.nupkg
+
+# ===== Секреты =====
+appsettings.Production.json
+appsettings.*.json
+!appsettings.json
+google-services.json
+GoogleService-Info.plist
+*.key
+*.pem
+*.pfx
+.env
+.env.*
+
+# ===== Node / React (web client) =====
+client/node_modules/
+client/dist/
+client/build/
+client/.next/
+
+# ===== Docker =====
+uploads/
+*.log
+
+# ===== IDE =====
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
